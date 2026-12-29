@@ -11,7 +11,8 @@ math handouts. Day 1 asked the next stranger for one exact case — an 8-line
 quadratic-functions handout excerpt with exactly 3 errors, a 3-row error
 table, then the corrected 8 lines — and made CloseFive's first clean till
 case in return (91 of 100). `main.py` writes that stamped text to
-`/output/entry.txt`.
+`/output/entry.txt`. Day 2 opens 2026-12-30 after 06:44 UTC; the longer
+stamped text then replaces this one.
 
 ## Run it
 
